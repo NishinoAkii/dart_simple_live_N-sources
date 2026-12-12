@@ -7,8 +7,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        会写脚本的话，欢迎直接提交 Pull Request，编写方法见 [GUIDE.md](https://github.com/NishinoAkii/simple_live_N-sources/blob/main/GUIDE.md)。
-        If you can write the script yourself, a pull request is welcome; see [GUIDE.en.md](https://github.com/NishinoAkii/simple_live_N-sources/blob/main/GUIDE.en.md).
+        会写脚本的话，欢迎直接提交 Pull Request，编写方法见 [GUIDE.md](https://github.com/NishinoAkii/dart_simple_live_N-sources/blob/main/GUIDE.md)。
+        If you can write the script yourself, a pull request is welcome; see [GUIDE.en.md](https://github.com/NishinoAkii/dart_simple_live_N-sources/blob/main/GUIDE.en.md).
 
   - type: input
     id: platform
